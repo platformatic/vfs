@@ -33,8 +33,8 @@ importers:
         specifier: ^7.7.4
         version: 7.8.6
       tstyche:
-        specifier: ^3.5.0
-        version: 3.5.0(typescript@5.9.3)
+        specifier: ^8.0.0
+        version: 8.0.0(typescript@5.9.3)
       typescript:
         specifier: ^5.8.2
         version: 5.9.3
@@ -489,12 +489,12 @@ packages:
     resolution: {integrity: sha512-ZOffsNrXYggvU1mDGHk54I96r26P8SyMjO5slMKSc7+IWmtB/MQKnEC2fP51imB3/pT6YK5cT5E8f+Dd9KdyOQ==}
     engines: {node: 20 || >=22}
 
-  tstyche@3.5.0:
-    resolution: {integrity: sha512-N4SUp/ZWaMGEcglpVFIzKez0GQEiBdfFDgcnqwv9O1mePZgos8N1cZCzNgGtPGo/w0ym04MjJcDnsw1sorEzgA==}
-    engines: {node: '>=18.19'}
+  tstyche@8.0.0:
+    resolution: {integrity: sha512-4h222mHLRoged6T32DfzG80zPbZ+amUpxKONpakktWwQwvwYqzCdw9p7QH+l4rmAZtJUKPksVI9i7ypBJITxyA==}
+    engines: {node: '>=24'}
     hasBin: true
     peerDependencies:
-      typescript: 4.x || 5.x
+      typescript: '>=5.4 <7.0 || >=7.1'
     peerDependenciesMeta:
       typescript:
         optional: true
@@ -983,7 +983,7 @@ snapshots:
       glob: 13.0.7
       minimatch: 10.2.6
 
-  tstyche@3.5.0(typescript@5.9.3):
+  tstyche@8.0.0(typescript@5.9.3):
     optionalDependencies:
       typescript: 5.9.3
 
